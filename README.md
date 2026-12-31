@@ -4,9 +4,9 @@
 
 [Open the interactive dashboard](https://ellieephan.github.io/Healthcare-ED-Utilization/) · [Download Excel](Dashboard.xlsx?raw=true) · [View summary data](summary.csv)
 
-[![Who visits most often? — 336 emergency visits](overview.svg)](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Healthcare)
+[![Who visits most often? — 336 emergency visits](overview.svg)](https://ellieephan.github.io/Healthcare-ED-Utilization/)
 
-**[Explore all seven dashboards](https://ellieephan.github.io/Retail-Margin-Lab/studio.html#Healthcare)** · Expand any comparison below to stay on GitHub.
+**[Compare age groups](https://ellieephan.github.io/Healthcare-ED-Utilization/)** · Expand any comparison below to stay on GitHub.
 
 <details>
 <summary><b>All</b> · 336 emergency visits</summary>
