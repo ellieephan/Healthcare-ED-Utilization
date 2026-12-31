@@ -1,0 +1,7 @@
+Residence,Age group,Period,Coverage,Patients,ED visits,Any ED visit
+Rural,25 to 64,12 months,All,55,71,30
+Rural,65+,12 months,All,44,55,22
+Rural,Under 25,12 months,All,17,24,9
+Urban,25 to 64,12 months,All,59,84,38
+Urban,65+,12 months,All,50,70,32
+Urban,Under 25,12 months,All,18,32,13
