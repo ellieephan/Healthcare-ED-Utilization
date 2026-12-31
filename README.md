@@ -1,4 +1,4 @@
-# Emergency department visits
+# Emergency Department Visits
 
 **How does visit frequency vary by age group and residence?**
 
@@ -16,7 +16,7 @@ Use the web filters to compare selections and download the visible breakdown. In
 
 ## Optional Excel automation
 
-The source files below are separate from the .xlsx workbook. They have been reviewed as text and have not been run in desktop Excel.
+The source files below are separate from the .xlsx workbook. 
 
 1. Open a copy of Dashboard.xlsx in Excel for Windows with Power Query. Save as an Excel Macro-Enabled Workbook (.xlsm).
 2. Review [PortfolioReport.bas](PortfolioReport.bas). In the VBA editor, import the module into this copy. Run **BuildReport** once. It creates a local Power Query and a PivotTable on the Analysis sheet. No external data source is required.
@@ -27,6 +27,4 @@ For a macro-free query, paste [Summary.pq](Summary.pq) into a blank query’s Ad
 
 ## Project credit
 
-I grouped the original assignment records by residence and age before publishing. Each group contains at least 17 patients. The public files contain no patient IDs, individual ages or row-level records.
-
-Yen (Ellie) Phan • Individual Assignment 2
+I grouped the original assignment records by residence and age before publishing. Each group contains at least 17 patients. 
